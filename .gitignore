@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Trained model artefacts (regenerate with: python train.py)
+models/*.pkl
+
+# Virtual environment
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/

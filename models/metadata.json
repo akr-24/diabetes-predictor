@@ -1,0 +1,39 @@
+{
+  "best_model": "RandomForest",
+  "feature_names": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age",
+    "Glucose_BMI",
+    "Age_Pregnancies",
+    "Insulin_Glucose_Ratio"
+  ],
+  "metrics": [
+    {
+      "model": "LogisticRegression",
+      "accuracy": 0.7818,
+      "precision": 0.7407,
+      "recall": 0.5405,
+      "f1": 0.625,
+      "roc_auc": 0.8841,
+      "cv_roc_auc_mean": 0.8524,
+      "cv_roc_auc_std": 0.0358
+    },
+    {
+      "model": "RandomForest",
+      "accuracy": 0.8727,
+      "precision": 0.8286,
+      "recall": 0.7838,
+      "f1": 0.8056,
+      "roc_auc": 0.9571,
+      "cv_roc_auc_mean": 0.9141,
+      "cv_roc_auc_std": 0.0205
+    }
+  ],
+  "uses_scaler": false
+}
